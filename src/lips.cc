@@ -260,9 +260,9 @@ int lipsLoad(const char* audioFileName, const char* headFileName)
     if (sep != nullptr) {
         *sep = '\0';
     }
-
-    strcpy(gLipsData.field_50, v60);
-
+    
+    strncpy(gLipsData.field_50, v60, sizeof(gLipsData.field_50));
+   
     strcat(path, _lips_fix_string(gLipsData.field_50, sizeof(gLipsData.field_50)));
     strcat(path, ".");
     strcat(path, gLipsData.field_60);
